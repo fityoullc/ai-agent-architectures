@@ -1,0 +1,12 @@
+{
+ "category": "technical",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-104"
+  }
+ ],
+ "reply": "Hi Priya, yes, you can. Go to Settings > Invoices > Numbering, where you can set a prefix (for example LS-2027-) and the next number (001). Numbers must stay unique, and Fernway won't reuse a number that has already been sent. Our help article KB-104, Customize invoice numbers, walks through it. Let us know if you run into any trouble.",
+ "needs_human": false,
+ "approval_reason": null
+}

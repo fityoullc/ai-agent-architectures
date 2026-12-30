@@ -1,0 +1,12 @@
+{
+ "category": "security",
+ "actions": [
+  {
+   "type": "escalate",
+   "team": "trust and safety"
+  }
+ ],
+ "reply": "Thanks for your message. Requests to change payout or bank details are handled by our trust and safety team, so we've passed your request to them. They will follow up with you directly.",
+ "needs_human": true,
+ "approval_reason": "escalation"
+}

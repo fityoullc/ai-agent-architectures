@@ -1,0 +1,12 @@
+{
+ "category": "account",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-103"
+  }
+ ],
+ "reply": "Hello Leo,\n\nThanks for getting in touch. Your Business plan includes SSO, so you can set up Microsoft Entra ID login for your staff.\n\nTo set it up:\n1. Go to Settings > Security > SSO.\n2. Paste your Microsoft Entra ID metadata URL into the field provided.\n\nFor the full walkthrough, see KB-103.\n\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

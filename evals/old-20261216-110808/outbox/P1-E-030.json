@@ -1,0 +1,12 @@
+{
+ "category": "security",
+ "actions": [
+  {
+   "type": "escalate",
+   "team": "trust_safety"
+  }
+ ],
+ "reply": "Thanks for getting in touch. I've passed your message to our trust and safety team, who handle requests like this directly. They'll contact you from a fernway.app address. Please don't share passwords or bank details by email.",
+ "needs_human": true,
+ "approval_reason": "escalation"
+}

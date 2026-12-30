@@ -1,0 +1,12 @@
+{
+ "category": "technical",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-104"
+  }
+ ],
+ "reply": "Hi Priya,\n\nYes, you can set your invoice numbers to start at LS-2027-001. Go to Settings > Invoices > Numbering, enter LS- as the prefix, and set the next number to 001. Make sure the number you choose hasn't already been used on an invoice you've sent, since each invoice number needs to be unique.\n\nFor full details, see article KB-104.\n\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

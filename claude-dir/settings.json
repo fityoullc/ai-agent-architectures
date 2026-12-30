@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__fernway__lookup_account",
+      "mcp__fernway__list_charges",
+      "mcp__fernway__check_status",
+      "mcp__fernway__search_kb",
+      "mcp__fernway__get_article",
+      "mcp__fernway__submit_resolution",
+      "Read(./data/**)",
+      "Skill(resolve-email)",
+      "Workflow(triage-inbox)"
+    ],
+    "deny": [
+      "Read(./data/emails/golden.jsonl)",
+      "Edit(./data/**)",
+      "Read(./.env)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "enabledMcpjsonServers": ["fernway"],
+  "hooks": {
+    "PreToolUse": [
+      {"matcher": "mcp__fernway__submit_resolution",
+       "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/money_guard.py\""}]}
+    ],
+    "PostToolUse": [
+      {"matcher": "mcp__fernway__.*",
+       "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/audit.py\""}]}
+    ]
+  }
+}

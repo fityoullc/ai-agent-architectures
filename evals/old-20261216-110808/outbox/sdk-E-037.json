@@ -1,0 +1,16 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "credit",
+   "amount": 14.9
+  },
+  {
+   "type": "kb",
+   "article": "KB-103"
+  }
+ ],
+ "reply": "Hi Leo,\n\nThanks for getting in touch, and sorry about the December 3 outage. Our status page shows an EU incident that day that lasted 6.5 hours. Your account qualifies for an outage credit of $14.90. That is 10% of the monthly Business plan price, and it's a fixed amount that doesn't depend on how much invoicing time was lost.\n\nTo turn on SSO, follow our guide \"Set up single sign-on (SSO)\" (KB-103). SSO with Okta, Microsoft Entra ID or Google is included in your Business plan. Go to Settings > Security > SSO and paste in your identity provider's metadata URL.\n\nBest regards,\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

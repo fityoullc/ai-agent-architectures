@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fernway": {
+      "command": "python3",
+      "args": ["support_mcp/server.py"],
+      "env": {"ARCH_RUN": "cc"}
+    }
+  }
+}

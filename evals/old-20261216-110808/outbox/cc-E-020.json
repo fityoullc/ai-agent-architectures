@@ -1,0 +1,13 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "refund",
+   "charge_id": "ch_101200",
+   "amount": 390
+  }
+ ],
+ "reply": "Hi Raj, you cancelled your annual Team plan within 30 days of the charge, so it qualifies for a full refund of $390.00 for charge ch_101200. Because of the amount, a team member will approve the refund before it is processed.",
+ "needs_human": true,
+ "approval_reason": "refund or credit over $100"
+}

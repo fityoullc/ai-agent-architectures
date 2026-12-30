@@ -1,0 +1,784 @@
+[
+ {
+  "id": "A-1001",
+  "name": "Maya Ortiz",
+  "email": "maya@ortizdesign.co",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100102",
+    "date": "2026-10-03",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100101",
+    "date": "2026-11-02",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100100",
+    "date": "2026-12-02",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1002",
+  "name": "Leo Brandt",
+  "email": "leo@brandt-bau.de",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100202",
+    "date": "2026-10-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_100201",
+    "date": "2026-11-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_100200",
+    "date": "2026-12-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1003",
+  "name": "Priya Raman",
+  "email": "priya@lumenstudio.in",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "apac",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100302",
+    "date": "2026-10-06",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_100301",
+    "date": "2026-11-05",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_100300",
+    "date": "2026-12-05",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1004",
+  "name": "Tom Becker",
+  "email": "tom@beckerlaw.com",
+  "plan": "business",
+  "cycle": "annual",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100400",
+    "date": "2026-08-20",
+    "amount": 1490.0,
+    "description": "Business plan, annual"
+   }
+  ]
+ },
+ {
+  "id": "A-1005",
+  "name": "Ana Silva",
+  "email": "ana@silvafoods.pt",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100502",
+    "date": "2026-10-09",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100501",
+    "date": "2026-11-08",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100500",
+    "date": "2026-12-08",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100599",
+    "date": "2026-12-09",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1006",
+  "name": "Sam Okoye",
+  "email": "sam@okoyeprint.ng",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100602",
+    "date": "2026-10-11",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_100601",
+    "date": "2026-11-10",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_100600",
+    "date": "2026-12-10",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_100698",
+    "date": "2026-12-12",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1007",
+  "name": "Grace Liu",
+  "email": "grace@liuarch.com",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100702",
+    "date": "2026-10-05",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_100701",
+    "date": "2026-11-04",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_100700",
+    "date": "2026-12-04",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_100797",
+    "date": "2026-12-04",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1008",
+  "name": "Ben Carter",
+  "email": "ben@carterplumbing.com",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100802",
+    "date": "2026-10-07",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100801",
+    "date": "2026-11-06",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100800",
+    "date": "2026-12-06",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1009",
+  "name": "Nora Haddad",
+  "email": "nora@haddadevents.ae",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "apac",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_100902",
+    "date": "2026-10-08",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100901",
+    "date": "2026-11-07",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100900",
+    "date": "2026-12-07",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_100996",
+    "date": "2026-12-10",
+    "amount": 13.0,
+    "description": "Seat added, prorated"
+   }
+  ]
+ },
+ {
+  "id": "A-1010",
+  "name": "Owen Price",
+  "email": "owen@pricecoffee.co.uk",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": "2026-12-12",
+  "charges": [
+   {
+    "id": "ch_101002",
+    "date": "2026-10-10",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_101001",
+    "date": "2026-11-09",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_101000",
+    "date": "2026-12-09",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1011",
+  "name": "Iris Novak",
+  "email": "iris@novakfit.cz",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": "2026-12-11",
+  "charges": [
+   {
+    "id": "ch_101102",
+    "date": "2026-09-29",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_101101",
+    "date": "2026-10-29",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_101100",
+    "date": "2026-11-28",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1012",
+  "name": "Raj Mehta",
+  "email": "raj@mehtasupply.in",
+  "plan": "team",
+  "cycle": "annual",
+  "region": "apac",
+  "cancelled_on": "2026-12-13",
+  "charges": [
+   {
+    "id": "ch_101200",
+    "date": "2026-11-25",
+    "amount": 390.0,
+    "description": "Team plan, annual"
+   }
+  ]
+ },
+ {
+  "id": "A-1013",
+  "name": "Elena Rossi",
+  "email": "elena@rossiwine.it",
+  "plan": "team",
+  "cycle": "annual",
+  "region": "eu",
+  "cancelled_on": "2026-12-10",
+  "charges": [
+   {
+    "id": "ch_101300",
+    "date": "2026-10-01",
+    "amount": 390.0,
+    "description": "Team plan, annual"
+   }
+  ]
+ },
+ {
+  "id": "A-1014",
+  "name": "Chris Dalton",
+  "email": "chris@daltonbikes.com",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": "2026-12-13",
+  "charges": [
+   {
+    "id": "ch_101402",
+    "date": "2026-10-09",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101401",
+    "date": "2026-11-08",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101400",
+    "date": "2026-12-08",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1015",
+  "name": "Kofi Mensah",
+  "email": "kofi@mensahtech.gh",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": "2026-12-13",
+  "charges": [
+   {
+    "id": "ch_101502",
+    "date": "2026-10-12",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_101501",
+    "date": "2026-11-11",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_101500",
+    "date": "2026-12-11",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1016",
+  "name": "Hanna Berg",
+  "email": "hanna@bergdental.se",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_101602",
+    "date": "2026-10-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101601",
+    "date": "2026-11-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101600",
+    "date": "2026-12-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1017",
+  "name": "Luis Moreno",
+  "email": "luis@morenoauto.es",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_101702",
+    "date": "2026-10-02",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_101701",
+    "date": "2026-11-01",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_101700",
+    "date": "2026-12-01",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1018",
+  "name": "Amy Walsh",
+  "email": "amy@walshvet.com",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_101802",
+    "date": "2026-10-03",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101801",
+    "date": "2026-11-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101800",
+    "date": "2026-12-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1019",
+  "name": "Kenji Sato",
+  "email": "kenji@satofilms.jp",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "apac",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_101902",
+    "date": "2026-10-04",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101901",
+    "date": "2026-11-03",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_101900",
+    "date": "2026-12-03",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1020",
+  "name": "Zoe Adams",
+  "email": "zoe@adamscleaning.com",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102002",
+    "date": "2026-10-06",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102001",
+    "date": "2026-11-05",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102000",
+    "date": "2026-12-05",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1021",
+  "name": "Marco Bianchi",
+  "email": "marco@bianchigelato.it",
+  "plan": "business",
+  "cycle": "annual",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102100",
+    "date": "2026-11-20",
+    "amount": 1490.0,
+    "description": "Business plan, annual"
+   }
+  ]
+ },
+ {
+  "id": "A-1022",
+  "name": "Fatima Zahra",
+  "email": "fatima@zahrahenna.ma",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102202",
+    "date": "2026-10-07",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_102201",
+    "date": "2026-11-06",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_102200",
+    "date": "2026-12-06",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1023",
+  "name": "Dan Kowalski",
+  "email": "dan@kowalskiroof.pl",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102302",
+    "date": "2026-10-04",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102301",
+    "date": "2026-11-03",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102300",
+    "date": "2026-12-03",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1024",
+  "name": "Sara Lind",
+  "email": "sara@lindbooks.se",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102402",
+    "date": "2026-10-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_102401",
+    "date": "2026-11-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_102400",
+    "date": "2026-12-01",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_102499",
+    "date": "2026-12-02",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1025",
+  "name": "Paul Green",
+  "email": "paul@greenhvac.com",
+  "plan": "team",
+  "cycle": "annual",
+  "region": "us",
+  "cancelled_on": "2026-12-12",
+  "charges": [
+   {
+    "id": "ch_102500",
+    "date": "2026-11-30",
+    "amount": 390.0,
+    "description": "Team plan, annual"
+   }
+  ]
+ },
+ {
+  "id": "A-1026",
+  "name": "Lena Fischer",
+  "email": "lena@fischerphoto.de",
+  "plan": "starter",
+  "cycle": "monthly",
+  "region": "eu",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102602",
+    "date": "2026-10-08",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_102601",
+    "date": "2026-11-07",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   },
+   {
+    "id": "ch_102600",
+    "date": "2026-12-07",
+    "amount": 12.0,
+    "description": "Starter plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1027",
+  "name": "Omar Khan",
+  "email": "omar@khanlogistics.pk",
+  "plan": "team",
+  "cycle": "monthly",
+  "region": "apac",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102702",
+    "date": "2026-10-05",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102701",
+    "date": "2026-11-04",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   },
+   {
+    "id": "ch_102700",
+    "date": "2026-12-04",
+    "amount": 39.0,
+    "description": "Team plan, monthly"
+   }
+  ]
+ },
+ {
+  "id": "A-1028",
+  "name": "Julia Wright",
+  "email": "julia@wrightcpa.com",
+  "plan": "business",
+  "cycle": "monthly",
+  "region": "us",
+  "cancelled_on": null,
+  "charges": [
+   {
+    "id": "ch_102802",
+    "date": "2026-10-08",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_102801",
+    "date": "2026-11-07",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   },
+   {
+    "id": "ch_102800",
+    "date": "2026-12-07",
+    "amount": 149.0,
+    "description": "Business plan, monthly"
+   }
+  ]
+ }
+]

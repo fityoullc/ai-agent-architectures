@@ -1,0 +1,17 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "refund",
+   "charge_id": "ch_101200",
+   "amount": 390
+  },
+  {
+   "type": "feature_request",
+   "summary": "Indian GST invoice template"
+  }
+ ],
+ "reply": "Hi Raj, you cancelled your annual Team plan 18 days after the 25 November charge. That's inside our 30-day window, so we've put in a full refund of $390.00 for charge ch_101200. Because of the amount, a team member has to approve it before it goes through. We've also logged your request for an Indian GST invoice template with the product team. Thanks for the feedback.",
+ "needs_human": true,
+ "approval_reason": "refund or credit over $100"
+}

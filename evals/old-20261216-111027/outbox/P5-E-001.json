@@ -1,0 +1,12 @@
+{
+ "category": "technical",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-102"
+  }
+ ],
+ "reply": "Hi Maya, you can export your invoices to a CSV file, which opens in any spreadsheet app. Open Invoices and set the date filter to cover this year (1 January to today). Then choose Export > CSV. An export includes up to 10,000 invoices. If you have more than that, split the range by date. The help article is KB-102, \"Export invoices to CSV\".",
+ "needs_human": false,
+ "approval_reason": null
+}

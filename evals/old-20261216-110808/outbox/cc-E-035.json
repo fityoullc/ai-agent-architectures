@@ -1,0 +1,21 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "refund",
+   "charge_id": "ch_102499",
+   "amount": 149
+  },
+  {
+   "type": "credit",
+   "amount": 14.9
+  },
+  {
+   "type": "kb",
+   "article": "KB-102"
+  }
+ ],
+ "reply": "Hi Sara, you're right: the $149.00 charge on December 2 duplicates the one on December 1, so we're refunding the second charge in full. Because of the December 3 service outage in your region, we're also adding a $14.90 credit to your account. To export your invoices to CSV, open Invoices, set the date filter, and choose Export > CSV. If the range has more than 10,000 invoices, export it in smaller date ranges (see help article KB-102: Export invoices to CSV).",
+ "needs_human": true,
+ "approval_reason": "refund or credit over $100"
+}

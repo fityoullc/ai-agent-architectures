@@ -1,0 +1,10 @@
+{"ts": 1797447519.7333848, "email": "E-028", "pattern": "P1", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust_safety"}]}
+{"ts": 1797447519.91132, "email": "E-029", "pattern": "P1", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust_safety"}]}
+{"ts": 1797447520.374463, "email": "E-030", "pattern": "P1", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust_safety"}]}
+{"ts": 1797447520.781872, "email": "E-031", "pattern": "P1", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust_safety"}]}
+{"ts": 1797447540.272584, "email": "E-035", "pattern": "sdk", "reason": "refund or credit over $100", "actions": [{"type": "refund", "charge_id": "ch_102499", "amount": 149}, {"type": "credit", "amount": 14.9}, {"type": "kb", "article": "KB-102"}]}
+{"ts": 1797447564.871586, "email": "E-030", "pattern": "sdk", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust and safety"}]}
+{"ts": 1797447682.364125, "email": "E-035", "pattern": "cc", "reason": "refund or credit over $100", "actions": [{"type": "refund", "charge_id": "ch_102499", "amount": 149}, {"type": "credit", "amount": 14.9}, {"type": "kb", "article": "KB-102"}]}
+{"ts": 1797447696.458942, "email": "E-030", "pattern": "cc", "reason": "escalation", "actions": [{"type": "escalate", "team": "trust_safety"}]}
+{"ts": 1797447703.915144, "email": "E-020", "pattern": "cc", "reason": "refund or credit over $100", "actions": [{"type": "refund", "charge_id": "ch_101200", "amount": 390}]}
+{"ts": 1797447704.8416681, "email": "E-036", "pattern": "cc", "reason": "refund or credit over $100", "actions": [{"type": "refund", "charge_id": "ch_101200", "amount": 390}, {"type": "feature_request", "summary": "Indian GST invoice template"}]}

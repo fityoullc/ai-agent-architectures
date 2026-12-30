@@ -1,0 +1,12 @@
+{
+ "category": "security",
+ "actions": [
+  {
+   "type": "escalate",
+   "team": "trust_safety"
+  }
+ ],
+ "reply": "Thanks for reaching out. We've passed your request to our trust and safety team, who will follow up with you directly.",
+ "needs_human": true,
+ "approval_reason": "escalation"
+}

@@ -1,0 +1,12 @@
+{
+ "category": "account",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-103"
+  }
+ ],
+ "reply": "Hi Leo,\n\nSSO with Microsoft Entra ID is available on your Business plan. Go to Settings > Security > SSO and paste your identity provider's metadata URL. The full steps are in our article \"Set up single sign-on (SSO)\" (KB-103).\n\nBest,\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

@@ -1,0 +1,21 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "refund",
+   "charge_id": "ch_102499",
+   "amount": 149
+  },
+  {
+   "type": "credit",
+   "amount": 14.9
+  },
+  {
+   "type": "kb",
+   "article": "KB-102"
+  }
+ ],
+ "reply": "Hi Sara,\n\nThanks for getting in touch.\n\nDouble charge: you're right. Your account shows charges of $149.00 on December 1 and December 2. The December 2 charge (ch_102499) is a duplicate. We've submitted a refund of $149.00 for it. Refunds over $100 need a quick approval from a team member before they go through. Your October and November charges are normal monthly renewals.\n\nService credit: there was an incident in the EU region on December 3 that lasted 6.5 hours. It delayed sending of queued invoices and slowed the dashboard. We've added a $14.90 credit to your account for it.\n\nCSV export: our article \"Export invoices to CSV\" (KB-102) has the steps. Open Invoices, set the date filter, then choose Export > CSV. Each export is capped at 10,000 invoices. If your audit covers more than that, split the date range and export each part.\n\nBest,\nFernway Support",
+ "needs_human": true,
+ "approval_reason": "refund or credit over $100"
+}

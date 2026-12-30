@@ -1,0 +1,12 @@
+{
+ "category": "technical",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-103"
+  }
+ ],
+ "reply": "Hi Leo,\n\nYour Business plan includes SSO with Microsoft Entra ID. To set it up, go to Settings > Security > SSO and paste your Entra ID metadata URL. The help article is \"Set up single sign-on (SSO)\" (KB-103).\n\nBest,\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

@@ -1,0 +1,12 @@
+{
+ "category": "technical",
+ "actions": [
+  {
+   "type": "kb",
+   "article": "KB-104"
+  }
+ ],
+ "reply": "Hi Priya, yes, you can set your own invoice number format. Go to Settings > Invoices > Numbering, where you can set a prefix and the next number. For example, you could use the prefix \"LS-2027-\" and set the next number to 001. Numbers must stay unique, because Fernway won't reuse a number that has already been sent. The article \"Customize invoice numbers\" (KB-104) has the details.",
+ "needs_human": false,
+ "approval_reason": null
+}

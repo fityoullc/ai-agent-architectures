@@ -1,0 +1,7 @@
+__pycache__/
+.env
+data/outbox/
+data/approvals.jsonl
+data/audit/
+evals/runs/
+real_run.log

@@ -1,0 +1,12 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "credit",
+   "amount": 14.9
+  }
+ ],
+ "reply": "Hello Hanna,\n\nThank you for getting in touch, and I'm sorry about the disruption. Our records show an incident in the EU region on December 3, from 09:00 to 15:30 (6.5 hours). During it, invoices were queued but not sent. That matches what you saw.\n\nWe're applying a $14.90 outage credit to your account.\n\nBest regards,\nFernway Support",
+ "needs_human": false,
+ "approval_reason": null
+}

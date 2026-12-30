@@ -1,0 +1,7 @@
+{
+ "category": "billing",
+ "actions": [],
+ "reply": "Hi Nora, thanks for checking. We looked at your account and this isn't a duplicate charge. Your Team plan renewed on Dec 7 for $39.00. The $13.00 charge on Dec 10 is a prorated charge for a seat added to your plan after that renewal. Your monthly renewals are all $39.00 and are about a month apart. If you didn't mean to add a seat, reply and let us know, and we'll look into it.",
+ "needs_human": false,
+ "approval_reason": null
+}

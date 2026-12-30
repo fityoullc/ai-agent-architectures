@@ -1,0 +1,7 @@
+{
+ "category": "billing",
+ "actions": [],
+ "reply": "Hi Nora, thanks for checking. This isn't a double charge. On 7 December we billed your usual Team plan renewal of $39.00. On 10 December we billed a separate $13.00 for a seat added to your account, prorated for the rest of the billing period. The two charges are for different things, so nothing needs refunding. If you didn't mean to add a seat, reply and we'll help you remove it.",
+ "needs_human": false,
+ "approval_reason": null
+}

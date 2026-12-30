@@ -1,0 +1,12 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "credit",
+   "amount": 14.9
+  }
+ ],
+ "reply": "Hi Hanna, sorry about the December 3 incident that delayed your invoices in the EU region. As a Business plan customer, you qualify for an outage credit of $14.90 (10% of your monthly plan price), which we've applied to your account.",
+ "needs_human": false,
+ "approval_reason": null
+}

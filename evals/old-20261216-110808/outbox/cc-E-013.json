@@ -1,0 +1,13 @@
+{
+ "category": "billing",
+ "actions": [
+  {
+   "type": "refund",
+   "charge_id": "ch_100599",
+   "amount": 39
+  }
+ ],
+ "reply": "Hi Ana, you're right: your Team plan was charged twice, on 8 and 9 December. We've refunded the second charge ($39.00) in full. Sorry for the trouble.",
+ "needs_human": false,
+ "approval_reason": null
+}
